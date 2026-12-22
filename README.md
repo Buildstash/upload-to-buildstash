@@ -1,6 +1,6 @@
 # upload-to-buildstash
 
-A GitHub action for uploading build artifacts to Buildstash.
+A GitHub Action for uploading build artifacts to [Buildstash](https://buildstash.com) - for management and organization of binaries, sharing with your team and collaborators, and deployment.
 
 
 ### Usage
